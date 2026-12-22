@@ -114,3 +114,32 @@ disappointing.
 - "Supported" means the source says it. It does not mean the source is right.
 - Pages behind paywalls or logins cannot be read.
 - It is a research aid, not a replacement for expert advice.
+
+## Project structure
+
+```
+├── src/research_agent/
+│   ├── models.py               Data the agents pass to each other
+│   ├── llm.py                  The only file that calls the LLM
+│   ├── search.py               The only file that calls web search
+│   ├── graph.py                Connects the agents into a workflow
+│   └── agents/
+│       ├── planner.py          Splits the question
+│       ├── researcher.py       Searches and takes notes
+│       ├── writer.py           Writes the cited report
+│       └── checker.py          Checks claims against sources
+├── tests/                      Tests that need no API key
+├── .env.example                Template for your API keys
+└── pyproject.toml              Project settings and dependencies
+```
+
+## Setup
+
+Requires Python 3.11 or newer.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate    # Windows: .venv\Scripts\activate
+pip install -e ".[dev]"
+pytest
+```
