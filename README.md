@@ -7,6 +7,9 @@ A research assistant that checks its own work. You ask a question. A small team
 of AI agents searches the web, writes a short cited report, and compares every
 claim with its source before you see the result.
 
+<img width="694" height="566" alt="image" src="https://github.com/user-attachments/assets/7cded440-9d66-4434-ad29-230be2dce456" />
+
+
 ## Why we are building it
 
 AI-written reports often sound confident while citing sources that do not say
