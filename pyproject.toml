@@ -8,9 +8,10 @@ version = "0.1.0"
 description = "A multi-agent research assistant that verifies every claim against its source."
 readme = "README.md"
 requires-python = ">=3.11"
-# Only what the code uses today. LangGraph and Streamlit get added in the
-# roadmap step that first needs them.
+# Only what the code uses today. Streamlit gets added in the roadmap
+# step that first needs it.
 dependencies = [
+    "langgraph>=1",
     "openai>=1",
     "pydantic>=2",
     "python-dotenv>=1",

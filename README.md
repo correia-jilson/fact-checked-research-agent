@@ -106,7 +106,7 @@ disappointing.
 ## Roadmap
 
 - [x] 1. A plain Python script: one LLM call that can use a search tool
-- [ ] 2. Planner, researcher and writer in LangGraph
+- [x] 2. Planner, researcher and writer in LangGraph
 - [ ] 3. Citation checker with a two-revision limit
 - [ ] 4. Researchers running in parallel
 - [ ] 5. Test questions and measured results
@@ -126,6 +126,7 @@ disappointing.
 │   ├── llm.py                  The only file that calls the LLM
 │   ├── search.py               The only file that calls web search
 │   ├── single_agent.py         One agent with web search, used as the baseline
+│   ├── __main__.py             Runs the workflow and prints the report
 │   ├── graph.py                Connects the agents into a workflow
 │   └── agents/
 │       ├── planner.py          Splits the question
@@ -151,5 +152,9 @@ pytest
 Copy `.env.example` to `.env`, add your DeepSeek and Tavily API keys, then run:
 
 ```bash
+# The multi-agent workflow: planner, researcher and writer
+python -m research_agent "Are electric buses cheaper than diesel buses for cities?"
+
+# The single agent we compare it with
 python -m research_agent.single_agent "Are electric buses cheaper than diesel buses for cities?"
 ```
